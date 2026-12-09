@@ -1,16 +1,31 @@
-## Hi there 👋
 
-<!--
-**Aksharakamsali/Aksharakamsali** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi there! 👋 I'm Akshara
 
-Here are some ideas to get you started:
+🎓 B.Tech CSM Student
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Aspiring Software Developer
+
+### 👩‍💻 About Me
+- 🌱 Currently learning Python, Java and C.
+- 🤖 Exploring Artificial Intelligence and Machine Learning.
+- 📚 Learning Data Structures and Algorithms.
+- 🚀 Interested in software development and technology.
+- 🎯 Working towards becoming a skilled Software Developer.
+
+### 🛠️ Skills & Technologies
+- C
+- Java
+- Python (Learning)
+- HTML (Beginner)
+- Git & GitHub (Learning)
+
+### 📌 Goals
+- Build real-world projects.
+- Improve my programming skills.
+- Explore AI and Machine Learning.
+
+### ✨ Quote
+"Consistency is the key to success!"
+
+Thanks for visiting my profile! 😊
+
