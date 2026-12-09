@@ -29,3 +29,8 @@
 
 Thanks for visiting my profile! 😊
 
+### 🌐 Connect With Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin)](https://www.linkedin.com/in/akshara-kamsali-478821431)
+
+
